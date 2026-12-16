@@ -1,25 +1,36 @@
-# Hey, I'm coda-uma 👋
+<div align="center">
 
-I build **small websites and self-running automations** — fixed price, fast turnaround, no jargon.
+# Hey, I'm Carlos 👋
+
+**Web developer & automation builder — I make small tools that run themselves.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-coda--uma.github.io%2Fportfolio-ff6d00?style=for-the-badge)](https://coda-uma.github.io/portfolio/)
 [![Live project](https://img.shields.io/badge/Live%20project-PlaySignal-2fd6e8?style=for-the-badge)](https://coda-uma.github.io/playsignal/)
 
-## What I do
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-| Service | Price | Turnaround |
-|---|---|---|
-| **Starter one-page site** — mobile-friendly, click-to-call, contact section, free hosting, 2 revision rounds | $150 fixed | 48 hours |
-| **Site fix & cleanup** — mobile issues, forms, SEO basics, speed | $100 fixed | 24 hours |
-| **Contact / booking form setup** | $125 fixed | 48 hours |
-| **Automated tracker / dashboard** — pulls your data source(s) on a schedule into one clean view | from $250 fixed | 3–7 days |
-| **Care plan** — small edits, uptime + form checks | $50/month | ongoing |
+**Now:** polishing PlaySignal, publishing my BetterDiscord themes, and taking on my first freelance client.
 
-Full details and sample work: **[coda-uma.github.io/portfolio](https://coda-uma.github.io/portfolio/)** · Starter site sample: **[sample-site.html](https://coda-uma.github.io/portfolio/sample-site.html)**
+</div>
+
+---
+
+I build **small websites and self-running automations** — fixed price, fast turnaround, no jargon. New Media grad (SUNY Orange) with an IT-support brain, based in New York, and a soft spot for gaming, digital deals, and good TV.
+
+## What I build
+
+- **Self-updating dashboards** — pull the data you pick on a schedule into one clean view, with safe fallbacks if a source goes down.
+- **Small, fast websites** — one mobile-friendly page that loads quickly, shows your hours and services, and makes it easy to call or message you.
+- **Automations & tools** — Python pipelines, data cleanup, and workflow scripts that handle the repetitive stuff.
 
 ## Featured project — PlaySignal
 
-[![PlaySignal](https://raw.githubusercontent.com/coda-uma/portfolio/main/assets/og-image.png)](https://coda-uma.github.io/playsignal/)
+[![PlaySignal screenshot](assets/playsignal.jpg)](https://coda-uma.github.io/playsignal/)
 
 A static entertainment storefront that keeps itself up to date:
 
@@ -30,7 +41,24 @@ A static entertainment storefront that keeps itself up to date:
 
 → **[Live site](https://coda-uma.github.io/playsignal/)** · **[Source](https://github.com/coda-uma/playsignal)**
 
-## How I work
+## More projects
+
+- **[BetterDiscord themes](https://github.com/coda-uma/betterdiscord-themes)** — custom CSS themes: a compact Xbox 360 NXE dashboard recreation and a charcoal-and-gold dark theme.
+- **[Portfolio & starter site](https://coda-uma.github.io/portfolio/)** — my portfolio plus a reusable one-page business site template ([sample](https://coda-uma.github.io/portfolio/sample-site.html)).
+
+## Work with me
+
+| Service | Price | Turnaround |
+| --- | --- | --- |
+| **Starter one-page site** — mobile-friendly, click-to-call, contact section, free hosting, 2 revision rounds | $150 fixed | 48 hours |
+| **Site fix & cleanup** — mobile issues, forms, SEO basics, speed | $100 fixed | 24 hours |
+| **Contact / booking form setup** | $125 fixed | 48 hours |
+| **Automated tracker / dashboard** — pulls your data source(s) on a schedule into one clean view | from $250 fixed | 3–7 days |
+| **Care plan** — small edits, uptime + form checks | $50/month | ongoing |
+
+Full details and sample work: **[coda-uma.github.io/portfolio](https://coda-uma.github.io/portfolio/)** · Starter site sample: **[sample-site.html](https://coda-uma.github.io/portfolio/sample-site.html)**
+
+### How I work
 
 1. You describe what's broken or missing.
 2. I send a short written scope: what's included, fixed price, delivery date.
