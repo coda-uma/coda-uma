@@ -39,4 +39,6 @@ A static entertainment storefront that keeps itself up to date:
 
 ## Get in touch
 
-Have a small job that needs building or fixing? Open an issue on the [portfolio repo](https://github.com/coda-uma/portfolio) or reach me through the platform you found me on.
+Have a small job that needs building or fixing? Email **[codaanduma@gmail.com](mailto:codaanduma@gmail.com)** or open an issue on the [portfolio repo](https://github.com/coda-uma/portfolio).
+
+Available 24/7 for my first client. No promises on traffic, rankings, or sales — just a written scope, the agreed delivery date, and a working site tested on phone and desktop.
