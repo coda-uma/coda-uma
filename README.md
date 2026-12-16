@@ -7,12 +7,12 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-coda--uma.github.io%2Fportfolio-ff6d00?style=for-the-badge)](https://coda-uma.github.io/portfolio/)
 [![Live project](https://img.shields.io/badge/Live%20project-PlaySignal-2fd6e8?style=for-the-badge)](https://coda-uma.github.io/playsignal/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](assets/badges/python.svg)
+![HTML5](assets/badges/html5.svg)
+![CSS3](assets/badges/css3.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
+![GitHub Pages](assets/badges/github-pages.svg)
+![Node.js](assets/badges/nodejs.svg)
 
 **Now:** polishing PlaySignal, publishing my BetterDiscord themes, and taking on my first freelance client.
 
